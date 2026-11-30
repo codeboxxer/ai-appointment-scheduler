@@ -8,5 +8,6 @@ export const lambdaHandler = async () => {
       message: "Appointments retrieved successfully",
       appointments: []
     })
+    
   };
 };
