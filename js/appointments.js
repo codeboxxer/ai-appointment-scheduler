@@ -1,3 +1,5 @@
+
+
 "use strict";
 
 const appointmentForm = document.getElementById("appointmentForm");
